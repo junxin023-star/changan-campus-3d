@@ -3048,7 +3048,7 @@ body.orbit #crosshair { display: none; }
       const beacon = new T.Mesh(new T.SphereGeometry(0.35, 8, 8), new T.MeshStandardMaterial({ color: lin('#ff3b2f'), emissive: lin('#ff2a20'), emissiveIntensity: 1.4 }));
       beacon.position.set(173.4, 74.6, -133); groups.details.add(beacon);
       const sign = U.textPlane('交通科技大厦', 9.5, 2.1, { bg: '#6f1d18', fg: '#efe0bb', size: 120, w: 1024, h: 224 });
-      sign.position.set(173.4, 52.5, -119.8); sign.rotation.y = 0;
+      sign.position.set(173.4, 52.5, -118.85); sign.rotation.y = 0;
       groups.details.add(sign);
     }
 
@@ -3091,6 +3091,9 @@ body.orbit #crosshair { display: none; }
         const pil = U.box(0.7, 21.4, 0.55, M.stone, px2, 10.8, 21.15);
         groups.details.add(pil);
       }
+      const baySign = U.textPlane('长安大学', 9.2, 1.8, { bg: '#74201a', fg: '#f0dfb8', size: 128, w: 1024, h: 224 });
+      baySign.position.set(312, 24.6, 16.15);
+      groups.details.add(baySign);
       // clock tower
       const tw = 8.2;
       groups.details.add(U.box(tw, 10.4, tw, M.stone, towerX, roof + 5.2, towerZ));

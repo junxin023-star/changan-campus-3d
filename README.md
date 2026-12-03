@@ -40,3 +40,12 @@
 - 单文件 `index.html`，three.js r147，全部资源内联，打开即可运行。
 
 如果发现明显不对的地方（比如某栋楼的位置或名字），欢迎提 issue 或直接改。
+
+
+## 资料参考
+
+- [长安大学团委 · 校园地图](https://xfjy.chd.edu.cn/info/1024/12168.htm)
+- [长安大学 · 南校区北院主教学楼入选西安市历史建筑](https://chd.edu.cn/cadxold/info/1194/9784.htm)
+- [澎湃新闻 · 今天，拥抱“女神”](https://www.thepaper.cn/newsDetail_forward_5487165)
+- [百度百科 · 长安大学彩虹桥](https://baike.baidu.com/item/%E9%95%BF%E5%AE%89%E5%A4%A7%E5%AD%A6%E5%BD%A9%E8%99%B9%E6%A1%A5/16181977)
+- [OpenStreetMap 版权与许可](https://www.openstreetmap.org/copyright)
